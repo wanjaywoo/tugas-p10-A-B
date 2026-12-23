@@ -1,0 +1,141 @@
+{
+  "identitas": {
+    "nama": "Rizwan Defriansyah",
+    "nim": "251552010002",
+    "hidden_layers": [
+      32,
+      16,
+      8
+    ],
+    "hidden_activation": "sigmoid",
+    "output_activation": "sigmoid",
+    "learning_rate": 0.08,
+    "momentum": 0.8
+  },
+  "gradient_check_relative_error": 4.0729150165585807e-10,
+  "gradient_check_passed": true,
+  "class_weight": {
+    "neg_weight": 1.0,
+    "pos_weight": 18.1257
+  },
+  "model_dengan_momentum": {
+    "threshold": 0.94,
+    "precision": 0.6711,
+    "recall": 0.6538,
+    "f1": 0.6623,
+    "pr_auc": 0.7018,
+    "confusion_matrix": [
+      [
+        1397,
+        25
+      ],
+      [
+        27,
+        51
+      ]
+    ],
+    "epochs_run": 16,
+    "val_best_f1": 0.7347
+  },
+  "model_tanpa_momentum": {
+    "threshold": 0.95,
+    "precision": 0.6667,
+    "recall": 0.5641,
+    "f1": 0.6111,
+    "pr_auc": 0.7046,
+    "confusion_matrix": [
+      [
+        1400,
+        22
+      ],
+      [
+        34,
+        44
+      ]
+    ],
+    "epochs_run": 19,
+    "val_best_f1": 0.7273
+  },
+  "false_negative_examples": [
+    {
+      "transaction_id": "TX002141",
+      "amount_idr": 432100,
+      "hour": 1,
+      "merchant_category": "online_gaming",
+      "channel": "online",
+      "distance_from_home_km": 2.2,
+      "is_foreign": 0,
+      "card_age_days": 1383,
+      "txn_count_24h": 2,
+      "amount_to_avg_ratio": 0.821,
+      "new_device": 1,
+      "failed_pin_24h": 0,
+      "is_fraud": 1,
+      "pred_prob": 0.7099
+    },
+    {
+      "transaction_id": "TX006809",
+      "amount_idr": 1009400,
+      "hour": 16,
+      "merchant_category": "fuel",
+      "channel": "online",
+      "distance_from_home_km": 522.1,
+      "is_foreign": 1,
+      "card_age_days": 1843,
+      "txn_count_24h": 1,
+      "amount_to_avg_ratio": 3.213,
+      "new_device": 0,
+      "failed_pin_24h": 0,
+      "is_fraud": 1,
+      "pred_prob": 0.9233
+    },
+    {
+      "transaction_id": "TX000581",
+      "amount_idr": 343000,
+      "hour": 14,
+      "merchant_category": "fuel",
+      "channel": "online",
+      "distance_from_home_km": 5.1,
+      "is_foreign": 0,
+      "card_age_days": 21,
+      "txn_count_24h": 2,
+      "amount_to_avg_ratio": 3.03,
+      "new_device": 0,
+      "failed_pin_24h": 0,
+      "is_fraud": 1,
+      "pred_prob": 0.807
+    },
+    {
+      "transaction_id": "TX006507",
+      "amount_idr": 244200,
+      "hour": 3,
+      "merchant_category": "electronics",
+      "channel": "pos",
+      "distance_from_home_km": 9.1,
+      "is_foreign": 0,
+      "card_age_days": 27,
+      "txn_count_24h": 9,
+      "amount_to_avg_ratio": 0.867,
+      "new_device": 0,
+      "failed_pin_24h": 0,
+      "is_fraud": 1,
+      "pred_prob": 0.3841
+    },
+    {
+      "transaction_id": "TX003446",
+      "amount_idr": 1236800,
+      "hour": 17,
+      "merchant_category": "travel",
+      "channel": "pos",
+      "distance_from_home_km": 0.9,
+      "is_foreign": 0,
+      "card_age_days": 606,
+      "txn_count_24h": 2,
+      "amount_to_avg_ratio": 4.07,
+      "new_device": 0,
+      "failed_pin_24h": 0,
+      "is_fraud": 1,
+      "pred_prob": 0.9335
+    }
+  ]
+}
